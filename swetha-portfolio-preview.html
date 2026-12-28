@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swetha P | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+/* Colours: change them here */
+:root {
+  --wine: #722f37;
+  --wine-dark: #4e1b23;
+  --blush: #f8eff0;
+  --white: #ffffff;
+  --text: #33262a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 110px; }
+body { font-family: "Work Sans", Arial, sans-serif; line-height: 1.7; color: var(--text); background: var(--white); }
+h1, h2, h3, .logo { font-family: Lora, Georgia, serif; color: var(--wine); line-height: 1.25; }
+a { color: var(--wine); }
+ul { list-style: none; }
+
+/* Navigation: links scroll sideways on small screens */
+.navbar { position: sticky; top: 0; z-index: 10; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 14px 6%; background: var(--white); border-bottom: 1px solid #ead9dc; }
+.logo { font-weight: 700; font-size: 1.25rem; text-decoration: none; }
+nav { display: flex; gap: 18px; overflow-x: auto; max-width: 100%; white-space: nowrap; }
+nav a { text-decoration: none; color: var(--text); border-bottom: 2px solid transparent; }
+nav a:hover, nav a:focus-visible { color: var(--wine); border-color: var(--wine); }
+
+/* Highlight the link of the section you clicked */
+body:has(#home:target) a[href="#home"], body:has(#about:target) a[href="#about"],
+body:has(#education:target) a[href="#education"], body:has(#skills:target) a[href="#skills"],
+body:has(#soft-skills:target) a[href="#soft-skills"], body:has(#projects:target) a[href="#projects"],
+body:has(#certifications:target) a[href="#certifications"], body:has(#contact:target) a[href="#contact"] { border-color: var(--wine); }
+
+/* Sections */
+section { padding: 72px max(6%, calc((100% - 1050px) / 2)); }
+h2 { font-size: 2rem; margin-bottom: 24px; }
+section > p { max-width: 70ch; }
+.tint { background: var(--blush); }
+
+/* Hero */
+.hero { background: var(--wine); color: var(--white); padding-top: 110px; padding-bottom: 110px; }
+.hero h1 { color: var(--white); font-size: clamp(2.3rem, 7vw, 4.5rem); }
+.role { font-weight: 600; margin: 16px 0 8px; }
+
+/* Buttons */
+.btn { display: inline-block; margin: 24px 12px 0 0; padding: 11px 24px; border: 2px solid var(--wine); border-radius: 30px; text-decoration: none; font-weight: 600; transition: 0.25s; }
+.btn:hover { background: var(--wine); color: var(--white); transform: translateY(-3px); }
+.hero .btn { color: var(--white); border-color: var(--white); }
+.hero .btn.solid, .hero .btn:hover { background: var(--white); color: var(--wine-dark); }
+
+/* Cards */
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+.card { background: var(--white); padding: 26px; border: 1px solid #ead9dc; border-radius: 16px; box-shadow: 0 6px 18px rgba(114, 47, 55, 0.08); transition: 0.25s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 12px 28px rgba(114, 47, 55, 0.18); }
+.card i { font-size: 2rem; color: var(--wine); margin-bottom: 10px; }
+.card h3 { margin-bottom: 10px; }
+.skills li { display: flex; flex-direction: column; align-items: center; text-align: center; font-weight: 600; }
+small { font-weight: 400; }
+
+/* Lists and tags */
+.features { list-style: disc; margin: 14px 0 14px 20px; }
+.tags span, .pills li { display: inline-block; margin: 0 8px 10px 0; padding: 5px 15px; border-radius: 20px; background: var(--blush); color: var(--wine-dark); }
+.pills li { background: var(--white); border: 1px solid var(--wine); }
+
+footer { text-align: center; padding: 24px; background: var(--wine-dark); color: var(--white); }
+
+@media (max-width: 600px) {
+  section { padding-top: 48px; padding-bottom: 48px; }
+  .hero { padding-top: 70px; padding-bottom: 70px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <a class="logo" href="#home">Swetha P</a>
+    <nav aria-label="Main">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#soft-skills">Soft Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <h1>Hello, I'm Swetha P</h1>
+      <p class="role">BCA Student | Aspiring IT Professional | Technology Enthusiast</p>
+      <p>I enjoy learning new technologies and building practical applications that solve everyday problems.</p>
+      <a class="btn solid" href="#projects">View My Projects</a>
+      <a class="btn" href="#contact">Contact Me</a>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>I am a motivated Bachelor of Computer Applications student with a passion for technology, software development and problem-solving. I aim to pursue an MCA, build a successful career in IT, and develop my long-term interest in computer science education.</p>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="tint">
+      <h2>Education</h2>
+      <article class="card">
+        <h3>Bachelor of Computer Applications (BCA)</h3>
+        <p>DRBCCC Hindu College</p>
+        <p>2024 – 2027</p>
+      </article>
+    </section>
+
+    <!-- Technical skills: copy one <li> to add a skill -->
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <ul class="grid skills">
+        <li class="card"><i class="fa-solid fa-c"></i>C Programming<small>Basic</small></li>
+        <li class="card"><i class="fa-solid fa-code"></i>C++<small>Basic</small></li>
+        <li class="card"><i class="fa-brands fa-python"></i>Python<small>Basic</small></li>
+        <li class="card"><i class="fa-brands fa-java"></i>Java<small>Basic</small></li>
+        <li class="card"><i class="fa-brands fa-html5"></i>HTML5<small>Basic</small></li>
+        <li class="card"><i class="fa-brands fa-css3-alt"></i>CSS3<small>Basic</small></li>
+        <li class="card"><i class="fa-brands fa-js"></i>JavaScript<small>Basic</small></li>
+        <li class="card"><i class="fa-solid fa-pen-ruler"></i>UI/UX Design<small>Basic</small></li>
+        <li class="card"><i class="fa-brands fa-figma"></i>Figma<small>Basic</small></li>
+        <li class="card"><i class="fa-solid fa-fire"></i>Firebase<small>Beginner</small></li>
+      </ul>
+    </section>
+
+    <!-- Soft skills -->
+    <section id="soft-skills" class="tint">
+      <h2>Soft Skills</h2>
+      <ul class="pills">
+        <li>Communication</li><li>Teamwork</li><li>Leadership</li><li>Problem Solving</li>
+        <li>Time Management</li><li>Adaptability</li><li>Public Speaking</li>
+      </ul>
+    </section>
+
+    <!-- Projects: copy one <article> to add a project -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid wide">
+        <article class="card">
+          <h3>BCA – ALL IN ONE</h3>
+          <p>A department-focused application designed to bring essential BCA services together on one platform, supporting students and simplifying department activities.</p>
+          <ul class="features">
+            <li>Student information management</li>
+            <li>Attendance management</li>
+            <li>Leave application</li>
+            <li>Department-related information</li>
+            <li>Centralized student services</li>
+          </ul>
+          <p class="tags"><span>Education</span><span>App design</span><span>Student services</span></p>
+        </article>
+        <article class="card">
+          <h3>Department Portal Application</h3>
+          <p>A digital portal concept designed to simplify communication and administration within the BCA department.</p>
+          <ul class="features">
+            <li>Student login</li>
+            <li>Attendance tracking</li>
+            <li>Leave request submission</li>
+            <li>Faculty and student access</li>
+          </ul>
+          <p class="tags"><span>Concept</span><span>Portal</span><span>Administration</span></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications: copy one <article> to add more -->
+    <section id="certifications" class="tint">
+      <h2>Certifications</h2>
+      <div class="grid wide">
+        <article class="card"><i class="fa-solid fa-certificate"></i><h3>UI/UX Fundamentals</h3></article>
+      </div>
+    </section>
+
+    <!-- Contact: replace the placeholder links -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p><i class="fa-solid fa-envelope"></i> <a href="mailto:swethaprabakaran1101@gmail.com">swethaprabakaran1101@gmail.com</a></p>
+      <p><i class="fa-solid fa-location-dot"></i> Chennai, Tamil Nadu, India</p>
+      <p><i class="fa-solid fa-phone"></i> Phone available on request</p>
+      <a class="btn" href="https://www.linkedin.com/"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+      <a class="btn" href="https://github.com/"><i class="fa-brands fa-github"></i> GitHub</a>
+    </section>
+  </main>
+
+  <footer>&copy; 2026 Swetha P. All rights reserved.</footer>
+</body>
+</html>
